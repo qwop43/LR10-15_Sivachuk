@@ -9,7 +9,7 @@ class CatFact(Base, TimestampMixin, SoftDeleteMixin):
     fact: Mapped[str] = mapped_column(Text, nullable=False)
     source: Mapped[str] = mapped_column(String(100), default="external")
     length: Mapped[int] = mapped_column(Integer, default=0)
-    is_verified: Mapped[bool] = mapped_column(Boolean, default=True)  # Виправлено назву
+    is_verified: Mapped[bool] = mapped_column(Boolean, default=True) 
     likes: Mapped[int] = mapped_column(Integer, default=0)
 
     def __repr__(self):
